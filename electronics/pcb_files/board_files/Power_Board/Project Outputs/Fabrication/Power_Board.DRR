@@ -1,5 +1,5 @@
 ----------------------------------------------------------------------------------------------------------------------------------
-NCDrill File Report For: Power_Board.PcbDoc   2/24/2026  12:44:15 AM
+NCDrill File Report For: Power_Board.PcbDoc   7/26/2026  11:26:49 AM
 ----------------------------------------------------------------------------------------------------------------------------------
 
 Layer Pair : Top Layer to Bottom Layer
@@ -7,37 +7,37 @@ ASCII RoundHoles File : Power_Board.TXT
 
 Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
 ----------------------------------------------------------------------------------------------------------------------------------
-T1      12mil (0.3mm)                                             Round             19        PTH        18.02inch (457.65mm)
-T2      35mil (0.9mm)                                             Round             4         PTH        0.30inch (7.50mm)
-T3      40mil (1.02mm)                                            Round             24        PTH        8.60inch (218.42mm)
-T4      43mil (1.1mm)                                             Round             2         PTH        0.95inch (24.15mm)
-T5      71mil (1.8mm)                                             Round             2         PTH        0.53inch (13.50mm)
-T6      106mil (2.7mm)                                            Round             2         PTH        0.28inch (7.20mm)
-T7      138mil (3.5mm)                                            Round             4         PTH        1.33inch (33.77mm)
-T8      40mil (1.02mm)                                            Round             10        NPTH       7.29inch (185.06mm)
+T1      12mil (0.3mm)                                             Round             17        PTH        15.25inch (387.32mm)
+T2      35mil (0.9mm)                                             Round             7         PTH        3.84inch (97.59mm)
+T3      39mil (1mm)                                               Round             8         PTH        4.05inch (102.92mm)
+T4      40mil (1.02mm)                                            Round             28        PTH        7.69inch (195.36mm)
+T5      43mil (1.1mm)                                             Round             2         PTH        0.95inch (24.15mm)
+T6      71mil (1.8mm)                                             Round             2         PTH        0.53inch (13.50mm)
+T7      106mil (2.7mm)                                            Round             2         PTH        0.28inch (7.20mm)
+T8      138mil (3.5mm)                                            Round             4         PTH        0.96inch (24.38mm)
+T9      40mil (1.02mm)                                            Round             12        NPTH       6.35inch (161.20mm)
+T10     118mil (3mm)                                              Round             2         NPTH       0.50inch (12.70mm)
 ----------------------------------------------------------------------------------------------------------------------------------
-Totals                                                                              67
+Totals                                                                              84
 
-Two holes at same point : 19
+Two holes at same point : 17
 -----------------------
-5520,11775
-5010,11775
-5500,11115
-4995,11115
-5490,10455
-4985,10455
-6905,9795
-6400,9795
-6730,9300
-6255,9300
-6915,8805
-6415,8805
-4475,6050
-4310,6050
-4150,6050
-4320,5405
-4160,5405
-4160,1265
-4005,1265
+4835,12010
+4285,12010
+4845,11575
+4285,11575
+4845,11140
+4285,11140
+4465,8670
+4235,8670
+4005,8670
+4265,7935
+4005,7935
+4235,7130
+4005,7130
+4785,5005
+4555,5005
+4235,15
+4005,15
 
-Total Processing Time (hh:mm:ss) : 00:00:01
+Total Processing Time (hh:mm:ss) : 00:00:00
