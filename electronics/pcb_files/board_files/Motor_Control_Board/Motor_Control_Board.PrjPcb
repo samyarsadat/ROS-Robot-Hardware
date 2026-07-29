@@ -9,7 +9,7 @@ OpenOutputs=1
 ArchiveProject=0
 TimestampOutput=0
 SeparateFolders=0
-TemplateLocationPath=E:\Projects\ROS Robot\ROS-Robot-Hardware\electronics\altium_config\templates\
+TemplateLocationPath=..\..\..\altium_config\templates\
 PinSwapBy_Netlabel=1
 PinSwapBy_Pin=1
 AllowPortNetNames=1
@@ -35,7 +35,7 @@ IsProjectConflictPreventionWarningsEnabled=0
 ConstraintManagerFlow=0
 IsVirtualBomDocumentRemoved=0
 OutputPath=Project Outputs
-LogFolderPath=
+LogFolderPath=Project Logs
 ManagedProjectGUID=
 IncludeDesignInRelease=0
 CrossRefSheetStyle=1
@@ -203,23 +203,6 @@ GenerateClassCluster=0
 DocumentUniqueId=
 
 [Document10]
-DocumentPath=Microcontroller.Harness
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document11]
 DocumentPath=Sensors.Harness
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -236,9 +219,89 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
+[Document11]
+DocumentPath=Microcontroller.Harness
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
+[Document12]
+DocumentPath=Motor_Control_Board.Annotation
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
+[DeviceSheetFolder1]
+Path=..\..\design_reuse\device_sheets\
+IncludeSubFolders=0
+
 [Parameter1]
 Name=MainProjectName
 Value=The ROS Robot Project
+
+[DeviceSheet1]
+DocumentPath=..\..\design_reuse\device_sheets\INA236_Sensor.SchDoc
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+GenerateClassCluster=0
+
+[DeviceSheet2]
+DocumentPath=..\..\design_reuse\device_sheets\INA236_Sensor.Harness
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+GenerateClassCluster=0
+
+[DeviceSheet3]
+DocumentPath=..\..\design_reuse\device_sheets\TMP112_Sensor.SchDoc
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+GenerateClassCluster=0
+
+[DeviceSheet4]
+DocumentPath=..\..\design_reuse\device_sheets\TMP112_Sensor.Harness
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+GenerateClassCluster=0
+
+[DeviceSheet5]
+DocumentPath=..\..\design_reuse\device_sheets\W5500_Ethernet.SchDoc
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+GenerateClassCluster=0
+
+[DeviceSheet6]
+DocumentPath=..\..\design_reuse\device_sheets\W5500_Ethernet.Harness
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+GenerateClassCluster=0
 
 [Configuration1]
 Name=Sources
@@ -823,6 +886,36 @@ OutputName12=Web Review Data
 OutputDocumentPath12=
 OutputVariantName12=
 OutputDefault12=0
+OutputType13=Ansoft Neutral
+OutputName13=Ansoft Neutral (AutoPCB)
+OutputDocumentPath13=
+OutputVariantName13=
+OutputDefault13=0
+OutputType14=HyperLynx
+OutputName14=HyperLynx (AutoPCB)
+OutputDocumentPath14=
+OutputVariantName14=
+OutputDefault14=0
+OutputType15=MathWorks
+OutputName15=MathWorks (AutoPCB)
+OutputDocumentPath15=
+OutputVariantName15=
+OutputDefault15=0
+OutputType16=Orcad v7 Capture Design
+OutputName16=Orcad v7 Capture Design (AutoSCH)
+OutputDocumentPath16=
+OutputVariantName16=
+OutputDefault16=0
+OutputType17=P-CAD ASCII
+OutputName17=P-CAD ASCII (AutoPCB)
+OutputDocumentPath17=
+OutputVariantName17=
+OutputDefault17=0
+OutputType18=P-CAD V16 Schematic Design
+OutputName18=P-CAD V16 Schematic Design (AutoSCH)
+OutputDocumentPath18=
+OutputVariantName18=
+OutputDefault18=0
 
 [OutputGroup10]
 Name=PostProcess Outputs
@@ -1275,8 +1368,8 @@ Type165=2
 [ERC Connection Matrix]
 L1=NNNNNNNNNWNWNNNWW
 L2=NNNNNNNWNNNWNNNWN
-L3=NNEENEEEENEWNEEWN
-L4=NNENNNWEENNWNENWN
+L3=NNENNEEEENEWNEEWN
+L4=NNNNNNWEENNWNENWN
 L5=NNNNNNNNNNNNNNNNN
 L6=NNENNNNEENNWNENWN
 L7=NNEWNNWEENNWNENWN
@@ -1299,9 +1392,105 @@ MatchParameter1=Comment
 MatchStrictly1=1
 MatchParameter2=Library Reference
 MatchStrictly2=1
-PhysicalNamingFormat=$Component_$RoomName
+PhysicalNamingFormat=$ComponentPrefix$GlobalIndex
 GlobalIndexSortOrder=3
 GlobalIndexSortLocation=0
+UniqueIDPath0=\TGOPONYF\TTXQXWCT
+DocumentName0=INA236_Sensor.SchDoc
+IsEnabled0=1
+SelectionScope0=All
+Order0=3
+IndexEnabled0=0
+IndexStartValue0=1
+Suffix0=
+UniqueIDPath1=\USGGLPEW
+DocumentName1=Microcontroller.SchDoc
+IsEnabled1=1
+SelectionScope1=All
+Order1=4
+IndexEnabled1=0
+IndexStartValue1=1
+Suffix1=
+UniqueIDPath2=
+DocumentName2=Motor_Control_Board.SchDoc
+IsEnabled2=1
+SelectionScope2=All
+Order2=1
+IndexEnabled2=0
+IndexStartValue2=1
+Suffix2=
+UniqueIDPath3=\ATSBIEEI
+DocumentName3=Motor_Driver.SchDoc
+IsEnabled3=1
+SelectionScope3=All
+Order3=6
+IndexEnabled3=0
+IndexStartValue3=1
+Suffix3=
+UniqueIDPath4=\FGJYGPPH
+DocumentName4=Motor_Driver.SchDoc
+IsEnabled4=1
+SelectionScope4=All
+Order4=7
+IndexEnabled4=0
+IndexStartValue4=1
+Suffix4=
+UniqueIDPath5=\RNLSAWFO
+DocumentName5=Motor_Driver.SchDoc
+IsEnabled5=1
+SelectionScope5=All
+Order5=8
+IndexEnabled5=0
+IndexStartValue5=1
+Suffix5=
+UniqueIDPath6=\MVJSDJDC
+DocumentName6=Motor_Driver.SchDoc
+IsEnabled6=1
+SelectionScope6=All
+Order6=9
+IndexEnabled6=0
+IndexStartValue6=1
+Suffix6=
+UniqueIDPath7=\TGOPONYF
+DocumentName7=Power_Reset.SchDoc
+IsEnabled7=1
+SelectionScope7=All
+Order7=2
+IndexEnabled7=0
+IndexStartValue7=1
+Suffix7=
+UniqueIDPath8=\ZIMKRNSB
+DocumentName8=Sensors.SchDoc
+IsEnabled8=1
+SelectionScope8=All
+Order8=10
+IndexEnabled8=0
+IndexStartValue8=1
+Suffix8=
+UniqueIDPath9=\ZIMKRNSB\PUVXNSIZ
+DocumentName9=TMP112_Sensor.SchDoc
+IsEnabled9=1
+SelectionScope9=All
+Order9=11
+IndexEnabled9=0
+IndexStartValue9=1
+Suffix9=
+UniqueIDPath10=\ZIMKRNSB\TXNHIHWK
+DocumentName10=TMP112_Sensor.SchDoc
+IsEnabled10=1
+SelectionScope10=All
+Order10=12
+IndexEnabled10=0
+IndexStartValue10=1
+Suffix10=
+UniqueIDPath11=\REENGEPC
+DocumentName11=W5500_Ethernet.SchDoc
+IsEnabled11=1
+SelectionScope11=All
+Order11=5
+IndexEnabled11=0
+IndexStartValue11=1
+Suffix11=
 
 [PrjClassGen]
 CompClassManualEnabled=0
@@ -1313,22 +1502,310 @@ NetClassManualEnabled=1
 NetClassSeparateForBusSections=0
 
 [LibraryUpdateOptions]
-SelectedOnly=1
+SelectedOnly=0
 UpdateVariants=1
 UpdateToLatestRevision=1
 PartTypes=0
 ComponentLibIdentifierKind0=Library Name And Type
-ComponentLibraryIdentifier0=my__new_schematic_lib_45.SchLib
-ComponentDesignItemID0=Hole
-ComponentSymbolReference0=Hole
+ComponentLibraryIdentifier0=Altium-Library.DbLib/Generic - Indicator LED
+ComponentDesignItemID0=GEN-CILAMBLCLR805
+ComponentSymbolReference0=LED
 ComponentUpdate0=1
 ComponentIsDeviceSheet0=0
 ComponentLibIdentifierKind1=Library Name And Type
-ComponentLibraryIdentifier1=my__new_schematic_lib_45.SchLib
-ComponentDesignItemID1=PGA2350
-ComponentSymbolReference1=PGA2350
+ComponentLibraryIdentifier1=Altium-Library.DbLib/Generic - Indicator LED
+ComponentDesignItemID1=GEN-CILGRNLCLR805
+ComponentSymbolReference1=LED
 ComponentUpdate1=1
 ComponentIsDeviceSheet1=0
+ComponentLibIdentifierKind2=Library Name And Type
+ComponentLibraryIdentifier2=Altium-Library.DbLib/Generic - MLCC
+ComponentDesignItemID2=GEN-CC100NT106V3KX7R402
+ComponentSymbolReference2=Bi-polar Capacitor
+ComponentUpdate2=1
+ComponentIsDeviceSheet2=0
+ComponentLibIdentifierKind3=Library Name And Type
+ComponentLibraryIdentifier3=Altium-Library.DbLib/Generic - MLCC
+ComponentDesignItemID3=GEN-CC100NT10V50KX7R603
+ComponentSymbolReference3=Bi-polar Capacitor
+ComponentUpdate3=1
+ComponentIsDeviceSheet3=0
+ComponentLibIdentifierKind4=Library Name And Type
+ComponentLibraryIdentifier4=Altium-Library.DbLib/Generic - MLCC
+ComponentDesignItemID4=GEN-CC10NT10V50KX7R603
+ComponentSymbolReference4=Bi-polar Capacitor
+ComponentUpdate4=1
+ComponentIsDeviceSheet4=0
+ComponentLibIdentifierKind5=Library Name And Type
+ComponentLibraryIdentifier5=Altium-Library.DbLib/Generic - MLCC
+ComponentDesignItemID5=GEN-CC10UT10V25KX7R1206
+ComponentSymbolReference5=Bi-polar Capacitor
+ComponentUpdate5=1
+ComponentIsDeviceSheet5=0
+ComponentLibIdentifierKind6=Library Name And Type
+ComponentLibraryIdentifier6=Altium-Library.DbLib/Generic - MLCC
+ComponentDesignItemID6=GEN-CC15PT1V25KC0G402
+ComponentSymbolReference6=Bi-polar Capacitor
+ComponentUpdate6=1
+ComponentIsDeviceSheet6=0
+ComponentLibIdentifierKind7=Library Name And Type
+ComponentLibraryIdentifier7=Altium-Library.DbLib/Generic - MLCC
+ComponentDesignItemID7=GEN-CC180PT5V50KC0G603
+ComponentSymbolReference7=Bi-polar Capacitor
+ComponentUpdate7=1
+ComponentIsDeviceSheet7=0
+ComponentLibIdentifierKind8=Library Name And Type
+ComponentLibraryIdentifier8=Altium-Library.DbLib/Generic - MLCC
+ComponentDesignItemID8=GEN-CC1NT10V50KX7R805
+ComponentSymbolReference8=Bi-polar Capacitor
+ComponentUpdate8=1
+ComponentIsDeviceSheet8=0
+ComponentLibIdentifierKind9=Library Name And Type
+ComponentLibraryIdentifier9=Altium-Library.DbLib/Generic - MLCC
+ComponentDesignItemID9=GEN-CC1UT10V25KX7R603
+ComponentSymbolReference9=Bi-polar Capacitor
+ComponentUpdate9=1
+ComponentIsDeviceSheet9=0
+ComponentLibIdentifierKind10=Library Name And Type
+ComponentLibraryIdentifier10=Altium-Library.DbLib/Generic - MLCC
+ComponentDesignItemID10=GEN-CC47NT10V25KX7R603
+ComponentSymbolReference10=Bi-polar Capacitor
+ComponentUpdate10=1
+ComponentIsDeviceSheet10=0
+ComponentLibIdentifierKind11=Library Name And Type
+ComponentLibraryIdentifier11=Altium-Library.DbLib/Generic - MLCC
+ComponentDesignItemID11=GEN-CC4U7T106V3KX5R402
+ComponentSymbolReference11=Bi-polar Capacitor
+ComponentUpdate11=1
+ComponentIsDeviceSheet11=0
+ComponentLibIdentifierKind12=Library Name And Type
+ComponentLibraryIdentifier12=Altium-Library.DbLib/Generic - MLCC
+ComponentDesignItemID12=GEN-CC4U7T106V3KX7R603
+ComponentSymbolReference12=Bi-polar Capacitor
+ComponentUpdate12=1
+ComponentIsDeviceSheet12=0
+ComponentLibIdentifierKind13=Library Name And Type
+ComponentLibraryIdentifier13=Altium-Library.DbLib/Generic - PCB
+ComponentDesignItemID13=GEN-PCBMHL3S5
+ComponentSymbolReference13=Hole
+ComponentUpdate13=1
+ComponentIsDeviceSheet13=0
+ComponentLibIdentifierKind14=Library Name And Type
+ComponentLibraryIdentifier14=Altium-Library.DbLib/Generic - PCB
+ComponentDesignItemID14=GEN-PCBTPS2
+ComponentSymbolReference14=Test Point
+ComponentUpdate14=1
+ComponentIsDeviceSheet14=0
+ComponentLibIdentifierKind15=Library Name And Type
+ComponentLibraryIdentifier15=Altium-Library.DbLib/Generic - Resistor
+ComponentDesignItemID15=GEN-CRR0603
+ComponentSymbolReference15=Resistor
+ComponentUpdate15=1
+ComponentIsDeviceSheet15=0
+ComponentLibIdentifierKind16=Library Name And Type
+ComponentLibraryIdentifier16=Altium-Library.DbLib/Generic - Resistor
+ComponentDesignItemID16=GEN-CRR100T1P8603
+ComponentSymbolReference16=Resistor
+ComponentUpdate16=1
+ComponentIsDeviceSheet16=0
+ComponentLibIdentifierKind17=Library Name And Type
+ComponentLibraryIdentifier17=Altium-Library.DbLib/Generic - Resistor
+ComponentDesignItemID17=GEN-CRR100T5P8603
+ComponentSymbolReference17=Resistor
+ComponentUpdate17=1
+ComponentIsDeviceSheet17=0
+ComponentLibIdentifierKind18=Library Name And Type
+ComponentLibraryIdentifier18=Altium-Library.DbLib/Generic - Resistor
+ComponentDesignItemID18=GEN-CRR10KT5P8603
+ComponentSymbolReference18=Resistor
+ComponentUpdate18=1
+ComponentIsDeviceSheet18=0
+ComponentLibIdentifierKind19=Library Name And Type
+ComponentLibraryIdentifier19=Altium-Library.DbLib/Generic - Resistor
+ComponentDesignItemID19=GEN-CRR1K5T1P8603
+ComponentSymbolReference19=Resistor
+ComponentUpdate19=1
+ComponentIsDeviceSheet19=0
+ComponentLibIdentifierKind20=Library Name And Type
+ComponentLibraryIdentifier20=Altium-Library.DbLib/Generic - Resistor
+ComponentDesignItemID20=GEN-CRR1KT1P16402
+ComponentSymbolReference20=Resistor
+ComponentUpdate20=1
+ComponentIsDeviceSheet20=0
+ComponentLibIdentifierKind21=Library Name And Type
+ComponentLibraryIdentifier21=Altium-Library.DbLib/Generic - Resistor
+ComponentDesignItemID21=GEN-CRR220T5P8603
+ComponentSymbolReference21=Resistor
+ComponentUpdate21=1
+ComponentIsDeviceSheet21=0
+ComponentLibIdentifierKind22=Library Name And Type
+ComponentLibraryIdentifier22=Altium-Library.DbLib/Generic - Resistor
+ComponentDesignItemID22=GEN-CRR27T1P8603
+ComponentSymbolReference22=Resistor
+ComponentUpdate22=1
+ComponentIsDeviceSheet22=0
+ComponentLibIdentifierKind23=Library Name And Type
+ComponentLibraryIdentifier23=Altium-Library.DbLib/Generic - Resistor
+ComponentDesignItemID23=GEN-CRR330T5P8603
+ComponentSymbolReference23=Resistor
+ComponentUpdate23=1
+ComponentIsDeviceSheet23=0
+ComponentLibIdentifierKind24=Library Name And Type
+ComponentLibraryIdentifier24=Altium-Library.DbLib/Generic - Resistor
+ComponentDesignItemID24=GEN-CRR33T5P16402
+ComponentSymbolReference24=Resistor
+ComponentUpdate24=1
+ComponentIsDeviceSheet24=0
+ComponentLibIdentifierKind25=Library Name And Type
+ComponentLibraryIdentifier25=Altium-Library.DbLib/Generic - Resistor
+ComponentDesignItemID25=GEN-CRR3K4T1P8603
+ComponentSymbolReference25=Resistor
+ComponentUpdate25=1
+ComponentIsDeviceSheet25=0
+ComponentLibIdentifierKind26=Library Name And Type
+ComponentLibraryIdentifier26=Altium-Library.DbLib/Generic - Resistor
+ComponentDesignItemID26=GEN-CRR4K7T5P8603
+ComponentSymbolReference26=Resistor
+ComponentUpdate26=1
+ComponentIsDeviceSheet26=0
+ComponentLibIdentifierKind27=Library Name And Type
+ComponentLibraryIdentifier27=Altium-Library.DbLib/Library - Aluminium Capacitor
+ComponentDesignItemID27=A781MN477M1ELAS025
+ComponentSymbolReference27=Capacitor
+ComponentUpdate27=1
+ComponentIsDeviceSheet27=0
+ComponentLibIdentifierKind28=Library Name And Type
+ComponentLibraryIdentifier28=Altium-Library.DbLib/Library - Button
+ComponentDesignItemID28=PTS815SJK250SMTRLFS
+ComponentSymbolReference28=2-pin NO Button
+ComponentUpdate28=1
+ComponentIsDeviceSheet28=0
+ComponentLibIdentifierKind29=Library Name And Type
+ComponentLibraryIdentifier29=Altium-Library.DbLib/Library - Connector
+ComponentDesignItemID29=43045-0812
+ComponentSymbolReference29=43045-0812
+ComponentUpdate29=1
+ComponentIsDeviceSheet29=0
+ComponentLibIdentifierKind30=Library Name And Type
+ComponentLibraryIdentifier30=Altium-Library.DbLib/Library - Crystal
+ComponentDesignItemID30=ABM8-272-T3
+ComponentSymbolReference30=ABM8-272-T3
+ComponentUpdate30=1
+ComponentIsDeviceSheet30=0
+ComponentLibIdentifierKind31=Library Name And Type
+ComponentLibraryIdentifier31=Altium-Library.DbLib/Library - IC
+ComponentDesignItemID31=DRV8245SQRXZRQ1
+ComponentSymbolReference31=DRV8245SQRXZRQ1
+ComponentUpdate31=1
+ComponentIsDeviceSheet31=0
+ComponentLibIdentifierKind32=Library Name And Type
+ComponentLibraryIdentifier32=Altium-Library.DbLib/Library - IC
+ComponentDesignItemID32=LM4040A30IDBZR
+ComponentSymbolReference32=LM4040
+ComponentUpdate32=1
+ComponentIsDeviceSheet32=0
+ComponentLibIdentifierKind33=Library Name And Type
+ComponentLibraryIdentifier33=Altium-Library.DbLib/Library - IC
+ComponentDesignItemID33=SC1510-A4
+ComponentSymbolReference33=SC1510-A4
+ComponentUpdate33=1
+ComponentIsDeviceSheet33=0
+ComponentLibIdentifierKind34=Library Name And Type
+ComponentLibraryIdentifier34=Altium-Library.DbLib/Library - IC
+ComponentDesignItemID34=SN74LVC2G17DCKR
+ComponentSymbolReference34=SN74LVC2G17DCKR
+ComponentUpdate34=1
+ComponentIsDeviceSheet34=0
+ComponentLibIdentifierKind35=Library Name And Type
+ComponentLibraryIdentifier35=Altium-Library.DbLib/Library - IC
+ComponentDesignItemID35=W25Q64JVZPIQ
+ComponentSymbolReference35=W25Q64JVZPIQ
+ComponentUpdate35=1
+ComponentIsDeviceSheet35=0
+ComponentLibIdentifierKind36=Library Name And Type
+ComponentLibraryIdentifier36=Altium-Library.DbLib/Library - Inductor
+ComponentDesignItemID36=AOTA-B201610S3R3-101-T
+ComponentSymbolReference36=Inductor
+ComponentUpdate36=1
+ComponentIsDeviceSheet36=0
+ComponentLibIdentifierKind37=Library Name And Type
+ComponentLibraryIdentifier37=Altium-Library.DbLib/Library - Inductor
+ComponentDesignItemID37=PA4343.222NLT
+ComponentSymbolReference37=Inductor
+ComponentUpdate37=1
+ComponentIsDeviceSheet37=0
+ComponentLibIdentifierKind38=Library Name And Type
+ComponentLibraryIdentifier38=Celestial Altium Library - altium_library.DbLib/Capacitors - Aluminum - Electrolytic TH
+ComponentDesignItemID38=860020373008
+ComponentSymbolReference38=Polarised Capacitor
+ComponentUpdate38=1
+ComponentIsDeviceSheet38=0
+ComponentLibIdentifierKind39=Library Name And Type
+ComponentLibraryIdentifier39=Celestial Altium Library - altium_library.DbLib/Capacitors - Ceramic - 1206
+ComponentDesignItemID39=CL31A226KAHNNNE
+ComponentSymbolReference39=Capacitor
+ComponentUpdate39=1
+ComponentIsDeviceSheet39=0
+ComponentLibIdentifierKind40=Library Name And Type
+ComponentLibraryIdentifier40=Celestial Altium Library - altium_library.DbLib/Connectors - Rectangular Headers Male Pins
+ComponentDesignItemID40=B6B-XH-A(LF)(SN)
+ComponentSymbolReference40=6 Pin
+ComponentUpdate40=1
+ComponentIsDeviceSheet40=0
+ComponentLibIdentifierKind41=Library Name And Type
+ComponentLibraryIdentifier41=Celestial Altium Library - altium_library.DbLib/Connectors - Rectangular Headers Male Pins
+ComponentDesignItemID41=BM02B-SRSS-TB(LF)(SN)
+ComponentSymbolReference41=2 Pin
+ComponentUpdate41=1
+ComponentIsDeviceSheet41=0
+ComponentLibIdentifierKind42=Library Name And Type
+ComponentLibraryIdentifier42=Celestial Altium Library - altium_library.DbLib/Connectors - Rectangular Headers Male Pins
+ComponentDesignItemID42=BM03B-SRSS-TB(LF)(SN)
+ComponentSymbolReference42=3 Pin
+ComponentUpdate42=1
+ComponentIsDeviceSheet42=0
+ComponentLibIdentifierKind43=Library Name And Type
+ComponentLibraryIdentifier43=Celestial Altium Library - altium_library.DbLib/Connectors - Rectangular Headers Male Pins
+ComponentDesignItemID43=BM07B-SRSS-TB(LF)(SN)
+ComponentSymbolReference43=7 Pin
+ComponentUpdate43=1
+ComponentIsDeviceSheet43=0
+ComponentLibIdentifierKind44=Library Name And Type
+ComponentLibraryIdentifier44=Celestial Altium Library - altium_library.DbLib/Diodes - TVS
+ComponentDesignItemID44=ESD5Z3.3T1G
+ComponentSymbolReference44=DIODE TVS UNI
+ComponentUpdate44=1
+ComponentIsDeviceSheet44=0
+ComponentLibIdentifierKind45=Library Name And Type
+ComponentLibraryIdentifier45=Celestial Altium Library - altium_library.DbLib/Diodes - TVS
+ComponentDesignItemID45=SMBJ13A
+ComponentSymbolReference45=DIODE TVS UNI
+ComponentUpdate45=1
+ComponentIsDeviceSheet45=0
+ComponentLibIdentifierKind46=Library Name And Type
+ComponentLibraryIdentifier46=Celestial Altium Library - altium_library.DbLib/Fuses - Fuse
+ComponentDesignItemID46=3413.0328.22
+ComponentSymbolReference46=MOUNTED FUSE
+ComponentUpdate46=1
+ComponentIsDeviceSheet46=0
+ComponentLibIdentifierKind47=Library Name And Type
+ComponentLibraryIdentifier47=Celestial Altium Library - altium_library.DbLib/Fuses - Fuse
+ComponentDesignItemID47=SF-1206F100-2
+ComponentSymbolReference47=MOUNTED FUSE
+ComponentUpdate47=1
+ComponentIsDeviceSheet47=0
+ComponentLibIdentifierKind48=Library Name And Type
+ComponentLibraryIdentifier48=Celestial Altium Library - altium_library.DbLib/MOSFET - Single - P-Ch
+ComponentDesignItemID48=DMP2045UQ-7
+ComponentSymbolReference48=DIODES MOSFET P-CH SOT-23-3
+ComponentUpdate48=1
+ComponentIsDeviceSheet48=0
+ComponentLibIdentifierKind49=Library Name And Type
+ComponentLibraryIdentifier49=Celestial Altium Library - altium_library.DbLib/Resistors - Current Sense SMT
+ComponentDesignItemID49=TLR3A20DR002FTDG
+ComponentSymbolReference49=Resistor
+ComponentUpdate49=1
+ComponentIsDeviceSheet49=0
 FullReplace=1
 UpdateDesignatorLock=1
 UpdatePartIDLock=1
@@ -1342,30 +1819,321 @@ RemoveParameters=0
 AddModels=1
 RemoveModels=1
 UpdateCurrentModels=1
-ParameterName0=Comment
+ParameterName0=Applications
 ParameterUpdate0=1
-ParameterName1=Component Kind
+ParameterName1=Approval Agency
 ParameterUpdate1=1
-ParameterName2=Description
+ParameterName2=Approvals
 ParameterUpdate2=1
-ParameterName3=Library Reference
+ParameterName3=Breaking Capacity @ Rated Voltage
 ParameterUpdate3=1
-ParameterName4=Manufacturer
+ParameterName4=Capacitance
 ParameterUpdate4=1
-ParameterName5=Part Number
+ParameterName5=Capacitance @ Frequency
 ParameterUpdate5=1
-ParameterName6=Supplier 1
+ParameterName6=Circuit
 ParameterUpdate6=1
-ParameterName7=Supplier Part Number 1
+ParameterName7=Color
 ParameterUpdate7=1
+ParameterName8=Comment
+ParameterUpdate8=1
+ParameterName9=Component Kind
+ParameterUpdate9=1
+ParameterName10=componentlink1description
+ParameterUpdate10=1
+ParameterName11=componentlink1url
+ParameterUpdate11=1
+ParameterName12=componentlink2description
+ParameterUpdate12=1
+ParameterName13=componentlink2url
+ParameterUpdate13=1
+ParameterName14=Composition
+ParameterUpdate14=1
+ParameterName15=Connector Type
+ParameterUpdate15=1
+ParameterName16=Contact Finish - Mating
+ParameterUpdate16=1
+ParameterName17=Contact Finish - Post
+ParameterUpdate17=1
+ParameterName18=Contact Length - Post
+ParameterUpdate18=1
+ParameterName19=Contact Material
+ParameterUpdate19=1
+ParameterName20=Contact Shape
+ParameterUpdate20=1
+ParameterName21=Contact Type
+ParameterUpdate21=1
+ParameterName22=Copyright
+ParameterUpdate22=1
+ParameterName23=Current - Continuous Drain (Id) @ 25°C
+ParameterUpdate23=1
+ParameterName24=Current - Peak Pulse (10/1000µs)
+ParameterUpdate24=1
+ParameterName25=Current Rating
+ParameterUpdate25=1
+ParameterName26=Current Rating (Amps)
+ParameterUpdate26=1
+ParameterName27=DC Resistance
+ParameterUpdate27=1
+ParameterName28=Description
+ParameterUpdate28=1
+ParameterName29=Device Package
+ParameterUpdate29=1
+ParameterName30=Dielectric
+ParameterUpdate30=1
+ParameterName31=Drain to Source Voltage (Vdss)
+ParameterUpdate31=1
+ParameterName32=Drive Voltage (Max Rds On,  Min Rds On)
+ParameterUpdate32=1
+ParameterName33=ESR
+ParameterUpdate33=1
+ParameterName34=Fastening Type
+ParameterUpdate34=1
+ParameterName35=Features
+ParameterUpdate35=1
+ParameterName36=FET Type
+ParameterUpdate36=1
+ParameterName37=Frequency
+ParameterUpdate37=1
+ParameterName38=Fuse Type
+ParameterUpdate38=1
+ParameterName39=Gate Charge (Qg) (Max) @ Vgs
+ParameterUpdate39=1
+ParameterName40=Height - Seated (Max)
+ParameterUpdate40=1
+ParameterName41=Input Capacitance (Ciss) (Max) @ Vds
+ParameterUpdate41=1
+ParameterName42=Insulation Color
+ParameterUpdate42=1
+ParameterName43=Insulation Height
+ParameterUpdate43=1
+ParameterName44=Insulation Material
+ParameterUpdate44=1
+ParameterName45=lastupdated
+ParameterUpdate45=1
+ParameterName46=Lead Spacing
+ParameterUpdate46=1
+ParameterName47=Lens Color
+ParameterUpdate47=1
+ParameterName48=Library Reference
+ParameterUpdate48=1
+ParameterName49=Lifecycle Status
+ParameterUpdate49=1
+ParameterName50=Lifetime @ Temp.
+ParameterUpdate50=1
+ParameterName51=Lifetime Temp
+ParameterUpdate51=1
+ParameterName52=Load Capacitance
+ParameterUpdate52=1
+ParameterName53=Manufacturer
+ParameterUpdate53=1
+ParameterName54=Material Flammability Rating
+ParameterUpdate54=1
+ParameterName55=Melting I²t
+ParameterUpdate55=1
+ParameterName56=Minimum Order
+ParameterUpdate56=1
+ParameterName57=Mounting Type
+ParameterUpdate57=1
+ParameterName58=Number of Positions
+ParameterUpdate58=1
+ParameterName59=Number of Positions Loaded
+ParameterUpdate59=1
+ParameterName60=Number of Rows
+ParameterUpdate60=1
+ParameterName61=Number of Terminations
+ParameterUpdate61=1
+ParameterName62=Operating Temperature
+ParameterUpdate62=1
+ParameterName63=Package / Case
+ParameterUpdate63=1
+ParameterName64=packaging
+ParameterUpdate64=1
+ParameterName65=Part Number
+ParameterUpdate65=1
+ParameterName66=Part Status
+ParameterUpdate66=1
+ParameterName67=partid
+ParameterUpdate67=1
+ParameterName68=Pitch - Mating
+ParameterUpdate68=1
+ParameterName69=Polarization
+ParameterUpdate69=1
+ParameterName70=Power
+ParameterUpdate70=1
+ParameterName71=Power - Peak Pulse
+ParameterUpdate71=1
+ParameterName72=Power (Watts)
+ParameterUpdate72=1
+ParameterName73=Power Dissipation (Max)
+ParameterUpdate73=1
+ParameterName74=Power Line Protection
+ParameterUpdate74=1
+ParameterName75=price
+ParameterUpdate75=1
+ParameterName76=Rds On (Max) @ Id, Vgs
+ParameterUpdate76=1
+ParameterName77=Resistance
+ParameterUpdate77=1
+ParameterName78=Response Time
+ParameterUpdate78=1
+ParameterName79=Ripple Current @ High Frequency
+ParameterUpdate79=1
+ParameterName80=Ripple Current @ Low Frequency
+ParameterUpdate80=1
+ParameterName81=Saturation Current
+ParameterUpdate81=1
+ParameterName82=series
+ParameterUpdate82=1
+ParameterName83=Shrouding
+ParameterUpdate83=1
+ParameterName84=Size / Dimension
+ParameterUpdate84=1
+ParameterName85=Size Variant
+ParameterUpdate85=1
+ParameterName86=Stability
+ParameterUpdate86=1
+ParameterName87=Style
+ParameterUpdate87=1
+ParameterName88=Supplier 1
+ParameterUpdate88=1
+ParameterName89=Supplier Device Package
+ParameterUpdate89=1
+ParameterName90=Supplier Part Number 1
+ParameterUpdate90=1
+ParameterName91=System
+ParameterUpdate91=1
+ParameterName92=Technology
+ParameterUpdate92=1
+ParameterName93=Temperature Coefficient
+ParameterUpdate93=1
+ParameterName94=Termination
+ParameterUpdate94=1
+ParameterName95=Thickness (Max)
+ParameterUpdate95=1
+ParameterName96=Tolerance
+ParameterUpdate96=1
+ParameterName97=Type
+ParameterUpdate97=1
+ParameterName98=Unidirectional Channels
+ParameterUpdate98=1
+ParameterName99=value
+ParameterUpdate99=1
+ParameterName100=Vgs (Max)
+ParameterUpdate100=1
+ParameterName101=Vgs(th) (Max) @ Id
+ParameterUpdate101=1
+ParameterName102=Voltage
+ParameterUpdate102=1
+ParameterName103=Voltage - Breakdown (Min)
+ParameterUpdate103=1
+ParameterName104=Voltage - Clamping (Max) @ Ipp
+ParameterUpdate104=1
+ParameterName105=Voltage - Rated
+ParameterUpdate105=1
+ParameterName106=Voltage - Reverse Standoff (Typ)
+ParameterUpdate106=1
+ParameterName107=Voltage Rating
+ParameterUpdate107=1
+ParameterName108=Voltage Rating - AC
+ParameterUpdate108=1
+ParameterName109=Voltage Rating - DC
+ParameterUpdate109=1
 ModelTypeGroup0=PCBLIB
 ModelTypeUpdate0=1
 ModelType0=PCBLIB
-ModelName0=hole_3.5
+ModelName0=43045-08YY_121314
 ModelUpdate0=1
 ModelType1=PCBLIB
-ModelName1=PGA2350
+ModelName1=ABM8272T3
 ModelUpdate1=1
+ModelType2=PCBLIB
+ModelName2=AOTAB201610S3R3101T
+ModelUpdate2=1
+ModelType3=PCBLIB
+ModelName3=CAP 0402_1005
+ModelUpdate3=1
+ModelType4=PCBLIB
+ModelName4=CAP 0603_1608
+ModelUpdate4=1
+ModelType5=PCBLIB
+ModelName5=CAP 0805_2012
+ModelUpdate5=1
+ModelType6=PCBLIB
+ModelName6=CAP 1206_3216
+ModelUpdate6=1
+ModelType7=PCBLIB
+ModelName7=CAP 1206_3216 - 0.8MM
+ModelUpdate7=1
+ModelType8=PCBLIB
+ModelName8=CAP TH ALUM ELEC D6.30mm S2.50mm H12.50mm
+ModelUpdate8=1
+ModelType9=PCBLIB
+ModelName9=CAP_A781-MN_KEM
+ModelUpdate9=1
+ModelType10=PCBLIB
+ModelName10=DIODES SOT-23-3
+ModelUpdate10=1
+ModelType11=PCBLIB
+ModelName11=DO214AA SMB
+ModelUpdate11=1
+ModelType12=PCBLIB
+ModelName12=FUSE 1206_3216 0.6MM
+ModelUpdate12=1
+ModelType13=PCBLIB
+ModelName13=Hole_3.5mm
+ModelUpdate13=1
+ModelType14=PCBLIB
+ModelName14=INDPM135125X650N
+ModelUpdate14=1
+ModelType15=PCBLIB
+ModelName15=JST BM02B-SRSS-TB
+ModelUpdate15=1
+ModelType16=PCBLIB
+ModelName16=JST BM03B-SRSS-TB
+ModelUpdate16=1
+ModelType17=PCBLIB
+ModelName17=JST BM07B-SRSS-TB
+ModelUpdate17=1
+ModelType18=PCBLIB
+ModelName18=JST XH B6B-XH-A
+ModelUpdate18=1
+ModelType19=PCBLIB
+ModelName19=LED 0805_2012
+ModelUpdate19=1
+ModelType20=PCBLIB
+ModelName20=PTS815SJK250SMTRLFS
+ModelUpdate20=1
+ModelType21=PCBLIB
+ModelName21=QFN40P1000X1000X90-81N-D
+ModelUpdate21=1
+ModelType22=PCBLIB
+ModelName22=RES 0402_1005
+ModelUpdate22=1
+ModelType23=PCBLIB
+ModelName23=RES 0603_1608
+ModelUpdate23=1
+ModelType24=PCBLIB
+ModelName24=SOD523F
+ModelUpdate24=1
+ModelType25=PCBLIB
+ModelName25=SON127P600X500X80-9N-D
+ModelUpdate25=1
+ModelType26=PCBLIB
+ModelName26=SOP65P210X110-6N
+ModelUpdate26=1
+ModelType27=PCBLIB
+ModelName27=SOT95P237X112-3N
+ModelUpdate27=1
+ModelType28=PCBLIB
+ModelName28=STACKPOLE CSR2512
+ModelUpdate28=1
+ModelType29=PCBLIB
+ModelName29=Test_Point_2mm
+ModelUpdate29=1
+ModelType30=PCBLIB
+ModelName30=VQFN-HR16_RXZ_TEX
+ModelUpdate30=1
 
 [DatabaseUpdateOptions]
 SelectedOnly=0
@@ -1428,19 +2196,134 @@ ComponentUpdate8=1
 ComponentIsDeviceSheet8=0
 
 [NetInfos]
-Net1=NetName=DRV_OUT1|NetColor=$000099FF
-Net2=NetName=DRV_OUT1_DRV1|NetColor=$000099FF
-Net3=NetName=DRV_OUT1_DRV2|NetColor=$000099FF
-Net4=NetName=DRV_OUT1_DRV3|NetColor=$000099FF
-Net5=NetName=DRV_OUT1_DRV4|NetColor=$000099FF
-Net6=NetName=DRV_OUT2|NetColor=$000099FF
-Net7=NetName=DRV_OUT2_DRV1|NetColor=$000099FF
-Net8=NetName=DRV_OUT2_DRV2|NetColor=$000099FF
-Net9=NetName=DRV_OUT2_DRV3|NetColor=$000099FF
-Net10=NetName=DRV_OUT2_DRV4|NetColor=$000099FF
-Net11=NetName=NetC13_1|NetColor=clRed
-Net12=NetName=NetF2_2|NetColor=clRed
-Net13=NetName=VMOT|NetColor=clRed
+Net1=NetName=+3V3|NetColor=$00FF0099
+Net2=NetName=+3V3A_ETH|NetColor=$00E8864A
+Net3=NetName=+5V|NetColor=clFuchsia
+Net4=NetName=ADC_VREF|NetColor=$00E8864A
+Net5=NetName=ADDR|NetColor=$00FF0099
+Net6=NetName=ADDR_BRD_TMP_A|NetColor=$00FF0099
+Net7=NetName=DIR|NetColor=$004FA86A
+Net8=NetName=DIR_DRV1|NetColor=$004FA86A
+Net9=NetName=DIR_DRV2|NetColor=$004FA86A
+Net10=NetName=DIR_DRV3|NetColor=$004FA86A
+Net11=NetName=DIR_DRV4|NetColor=$004FA86A
+Net12=NetName=DRV_FAULT|NetColor=$00000098
+Net13=NetName=DRV_OUT1|NetColor=$000099FF
+Net14=NetName=DRV_OUT1_DRV1|NetColor=$000099FF
+Net15=NetName=DRV_OUT1_DRV2|NetColor=$000099FF
+Net16=NetName=DRV_OUT1_DRV3|NetColor=$000099FF
+Net17=NetName=DRV_OUT1_DRV4|NetColor=$000099FF
+Net18=NetName=DRV_OUT2|NetColor=$000099FF
+Net19=NetName=DRV_OUT2_DRV1|NetColor=$000099FF
+Net20=NetName=DRV_OUT2_DRV2|NetColor=$000099FF
+Net21=NetName=DRV_OUT2_DRV3|NetColor=$000099FF
+Net22=NetName=DRV_OUT2_DRV4|NetColor=$000099FF
+Net23=NetName=DRV_SLEEP|NetColor=$004FA86A
+Net24=NetName=DRV_SLEEP_IO|NetColor=$000099FF
+Net25=NetName=DVDD_1V1|NetColor=$000099FF
+Net26=NetName=ENC.CHA|NetColor=$0032C2F1
+Net27=NetName=ENC.CHA_DRV1|NetColor=$0032C2F1
+Net28=NetName=ENC.CHA_DRV2|NetColor=$0032C2F1
+Net29=NetName=ENC.CHA_DRV3|NetColor=$0032C2F1
+Net30=NetName=ENC.CHA_DRV4|NetColor=$0032C2F1
+Net31=NetName=ENC.CHB|NetColor=$0032C2F1
+Net32=NetName=ENC.CHB_DRV1|NetColor=$0032C2F1
+Net33=NetName=ENC.CHB_DRV2|NetColor=$0032C2F1
+Net34=NetName=ENC.CHB_DRV3|NetColor=$0032C2F1
+Net35=NetName=ENC.CHB_DRV4|NetColor=$0032C2F1
+Net36=NetName=ENC_DRV1.CHA|NetColor=$0032C2F1
+Net37=NetName=ENC_DRV1.CHB|NetColor=$0032C2F1
+Net38=NetName=ENC_DRV2.CHA|NetColor=$0032C2F1
+Net39=NetName=ENC_DRV2.CHB|NetColor=$0032C2F1
+Net40=NetName=ENC_DRV3.CHA|NetColor=$0032C2F1
+Net41=NetName=ENC_DRV3.CHB|NetColor=$0032C2F1
+Net42=NetName=ENC_DRV4.CHA|NetColor=$0032C2F1
+Net43=NetName=ENC_DRV4.CHB|NetColor=$0032C2F1
+Net44=NetName=ENCA_BF|NetColor=$0032C2F1
+Net45=NetName=ENCA_BF_DRV1|NetColor=$0032C2F1
+Net46=NetName=ENCA_BF_DRV2|NetColor=$0032C2F1
+Net47=NetName=ENCA_BF_DRV3|NetColor=$0032C2F1
+Net48=NetName=ENCA_BF_DRV4|NetColor=$0032C2F1
+Net49=NetName=ENCB_BF|NetColor=$0032C2F1
+Net50=NetName=ENCB_BF_DRV1|NetColor=$0032C2F1
+Net51=NetName=ENCB_BF_DRV2|NetColor=$0032C2F1
+Net52=NetName=ENCB_BF_DRV3|NetColor=$0032C2F1
+Net53=NetName=ENCB_BF_DRV4|NetColor=$0032C2F1
+Net54=NetName=ETH_INT|NetColor=$0032C2F1
+Net55=NetName=ETH_RST|NetColor=clLime
+Net56=NetName=FAULT|NetColor=$00000098
+Net57=NetName=FAULT_DRV1|NetColor=$00000098
+Net58=NetName=FAULT_DRV2|NetColor=$00000098
+Net59=NetName=FAULT_DRV3|NetColor=$00000098
+Net60=NetName=FAULT_DRV4|NetColor=$00000098
+Net61=NetName=IMU0_IO.INT|NetColor=$0032C2F1
+Net62=NetName=IMU0_IO.RESET|NetColor=clLime
+Net63=NetName=IMU1_IO.INT|NetColor=$0032C2F1
+Net64=NetName=IMU1_IO.RESET|NetColor=clLime
+Net65=NetName=IN-|NetColor=clRed
+Net66=NetName=IN+|NetColor=clRed
+Net67=NetName=INT|NetColor=$0032C2F1
+Net68=NetName=IO_DRV1.DIR|NetColor=$004FA86A
+Net69=NetName=IO_DRV1.PROPI|NetColor=$00E8864A
+Net70=NetName=IO_DRV1.PWM|NetColor=$004FA86A
+Net71=NetName=IO_DRV2.DIR|NetColor=$004FA86A
+Net72=NetName=IO_DRV2.PROPI|NetColor=$00E8864A
+Net73=NetName=IO_DRV2.PWM|NetColor=$004FA86A
+Net74=NetName=IO_DRV3.DIR|NetColor=$004FA86A
+Net75=NetName=IO_DRV3.PROPI|NetColor=$00E8864A
+Net76=NetName=IO_DRV3.PWM|NetColor=$004FA86A
+Net77=NetName=IO_DRV4.DIR|NetColor=$004FA86A
+Net78=NetName=IO_DRV4.PROPI|NetColor=$00E8864A
+Net79=NetName=IO_DRV4.PWM|NetColor=$004FA86A
+Net80=NetName=IPROPI|NetColor=$00E8864A
+Net81=NetName=IPROPI_DRV1|NetColor=$00E8864A
+Net82=NetName=IPROPI_DRV2|NetColor=$00E8864A
+Net83=NetName=IPROPI_DRV3|NetColor=$00E8864A
+Net84=NetName=IPROPI_DRV4|NetColor=$00E8864A
+Net85=NetName=MDI_JRX_N|NetColor=$0000CC00
+Net86=NetName=MDI_JRX_P|NetColor=$0000CC00
+Net87=NetName=MDI_JTX_N|NetColor=$000099FF
+Net88=NetName=MDI_JTX_P|NetColor=$000099FF
+Net89=NetName=MDI_RX_N|NetColor=$0000CC00
+Net90=NetName=MDI_RX_P|NetColor=$0000CC00
+Net91=NetName=MDI_TX_N|NetColor=$000099FF
+Net92=NetName=MDI_TX_P|NetColor=$000099FF
+Net93=NetName=NetC45_1|NetColor=$0000CC00
+Net94=NetName=NetC47_2|NetColor=$0000CC00
+Net95=NetName=NetC5_2|NetColor=clRed
+Net96=NetName=NetC54_1|NetColor=$0032C2F1
+Net97=NetName=NetC60_1|NetColor=$0032C2F1
+Net98=NetName=NetC63_1|NetColor=$0032C2F1
+Net99=NetName=NetC69_1|NetColor=$0032C2F1
+Net100=NetName=NetC72_1|NetColor=$0032C2F1
+Net101=NetName=NetF1_2|NetColor=$00FF0099
+Net102=NetName=NetF2_1|NetColor=clFuchsia
+Net103=NetName=NetF3_1|NetColor=clRed
+Net104=NetName=NetF3_2|NetColor=clRed
+Net105=NetName=NetJ4_4|NetColor=clFuchsia
+Net106=NetName=NetJ5_4|NetColor=clFuchsia
+Net107=NetName=NetJ6_4|NetColor=clFuchsia
+Net108=NetName=NetJ7_4|NetColor=clFuchsia
+Net109=NetName=PWM|NetColor=$004FA86A
+Net110=NetName=PWM_DRV1|NetColor=$004FA86A
+Net111=NetName=PWM_DRV2|NetColor=$004FA86A
+Net112=NetName=PWM_DRV3|NetColor=$004FA86A
+Net113=NetName=PWM_DRV4|NetColor=$004FA86A
+Net114=NetName=RESET|NetColor=clLime
+Net115=NetName=RST|NetColor=clLime
+Net116=NetName=RUN|NetColor=clLime
+Net117=NetName=SLEEP|NetColor=$004FA86A
+Net118=NetName=SLEEP_DRV1|NetColor=$004FA86A
+Net119=NetName=SLEEP_DRV2|NetColor=$004FA86A
+Net120=NetName=SLEEP_DRV3|NetColor=$004FA86A
+Net121=NetName=SLEEP_DRV4|NetColor=$004FA86A
+Net122=NetName=SMB.ALERT|NetColor=$0032C2F1
+Net123=NetName=SMB.ALERT_BRD_TMP_A|NetColor=$0032C2F1
+Net124=NetName=SMB.ALERT_BRD_TMP_B|NetColor=$0032C2F1
+Net125=NetName=SMB0.ALERT|NetColor=$0032C2F1
+Net126=NetName=VMOT|NetColor=clRed
+Net127=NetName=VREG_AVDD|NetColor=$000099FF
+Net128=NetName=VREG_LX|NetColor=$000099FF
 
 [Comparison Options]
 ComparisonOptions0=Kind=Net|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0

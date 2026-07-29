@@ -13,5 +13,6 @@ electronics/**/Project *
 !electronics/**/Project Outputs/Project Exports
 electronics/**/Project Outputs/Design Rule Check - *.*
 electronics/**/Status Report.txt
+electronics/altium_config/project_template/Project_Template.PrjPcbStructure
 **/desktop.ini
 **/.vscode
