@@ -9,6 +9,7 @@ cad_files/G-Code
 electronics/**/__Previews
 electronics/**/History
 electronics/**/Project *
+electronics/**/*.LOG
 !electronics/**/Project Outputs
 !electronics/**/Project Outputs/Project Exports
 electronics/**/Project Outputs/Design Rule Check - *.*
