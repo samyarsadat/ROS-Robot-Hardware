@@ -886,6 +886,36 @@ OutputName12=Web Review Data
 OutputDocumentPath12=
 OutputVariantName12=
 OutputDefault12=0
+OutputType13=Ansoft Neutral
+OutputName13=Ansoft Neutral (AutoPCB)
+OutputDocumentPath13=
+OutputVariantName13=
+OutputDefault13=0
+OutputType14=HyperLynx
+OutputName14=HyperLynx (AutoPCB)
+OutputDocumentPath14=
+OutputVariantName14=
+OutputDefault14=0
+OutputType15=MathWorks
+OutputName15=MathWorks (AutoPCB)
+OutputDocumentPath15=
+OutputVariantName15=
+OutputDefault15=0
+OutputType16=Orcad v7 Capture Design
+OutputName16=Orcad v7 Capture Design (AutoSCH)
+OutputDocumentPath16=
+OutputVariantName16=
+OutputDefault16=0
+OutputType17=P-CAD ASCII
+OutputName17=P-CAD ASCII (AutoPCB)
+OutputDocumentPath17=
+OutputVariantName17=
+OutputDefault17=0
+OutputType18=P-CAD V16 Schematic Design
+OutputName18=P-CAD V16 Schematic Design (AutoSCH)
+OutputDocumentPath18=
+OutputVariantName18=
+OutputDefault18=0
 
 [OutputGroup10]
 Name=PostProcess Outputs
@@ -1209,7 +1239,7 @@ Type37=1
 Type38=2
 Type39=2
 Type40=2
-Type41=0
+Type41=1
 Type42=2
 Type43=1
 Type44=0
@@ -1322,7 +1352,7 @@ Type150=2
 Type151=2
 Type152=1
 Type153=1
-Type154=0
+Type154=1
 Type155=0
 Type156=0
 Type157=0
@@ -1336,20 +1366,20 @@ Type164=1
 Type165=2
 
 [ERC Connection Matrix]
-L1=NNNNNNNNNWNWNNNWW
-L2=NNNNNNNWNNNWNNNWN
-L3=NNENNEEEENEWNEEWN
-L4=NNNNNNWEENNWNENWN
+L1=NNNNNNNNNNNWNNNWW
+L2=NNNNNNNNNNNWNWNWN
+L3=NNEENEEEENEWNEEWN
+L4=NNENNNWEENNWNENWN
 L5=NNNNNNNNNNNNNNNNN
 L6=NNENNNNEENNWNENWN
 L7=NNEWNNWEENNWNENWN
-L8=NWEENEENEEENNEENN
+L8=NNEENEENEEENNEENN
 L9=NNEENEEEENEWNEEWW
-L10=WNNNNNNENNEWNNEWN
+L10=NNNNNNNENNEWNNEWN
 L11=NNENNNNEEENWNENWN
 L12=WWWWNWWNWWWNWWWNN
 L13=NNNNNNNNNNNWNNNWW
-L14=NNEENEEEENEWNNEWW
+L14=NWEENEEEENEWNEEWW
 L15=NNENNNNEEENWNENWW
 L16=WWWWNWWNWWWNWWWNW
 L17=WNNNNNNNWNNNWWWWN
@@ -2274,26 +2304,29 @@ Net105=NetName=NetJ4_4|NetColor=clFuchsia
 Net106=NetName=NetJ5_4|NetColor=clFuchsia
 Net107=NetName=NetJ6_4|NetColor=clFuchsia
 Net108=NetName=NetJ7_4|NetColor=clFuchsia
-Net109=NetName=PWM|NetColor=$004FA86A
-Net110=NetName=PWM_DRV1|NetColor=$004FA86A
-Net111=NetName=PWM_DRV2|NetColor=$004FA86A
-Net112=NetName=PWM_DRV3|NetColor=$004FA86A
-Net113=NetName=PWM_DRV4|NetColor=$004FA86A
-Net114=NetName=RESET|NetColor=clLime
-Net115=NetName=RST|NetColor=clLime
-Net116=NetName=RUN|NetColor=clLime
-Net117=NetName=SLEEP|NetColor=$004FA86A
-Net118=NetName=SLEEP_DRV1|NetColor=$004FA86A
-Net119=NetName=SLEEP_DRV2|NetColor=$004FA86A
-Net120=NetName=SLEEP_DRV3|NetColor=$004FA86A
-Net121=NetName=SLEEP_DRV4|NetColor=$004FA86A
-Net122=NetName=SMB.ALERT|NetColor=$0032C2F1
-Net123=NetName=SMB.ALERT_BRD_TMP_A|NetColor=$0032C2F1
-Net124=NetName=SMB.ALERT_BRD_TMP_B|NetColor=$0032C2F1
-Net125=NetName=SMB0.ALERT|NetColor=$0032C2F1
-Net126=NetName=VMOT|NetColor=clRed
-Net127=NetName=VREG_AVDD|NetColor=$000099FF
-Net128=NetName=VREG_LX|NetColor=$000099FF
+Net109=NetName=NetR8_1|NetColor=$00E8864A
+Net110=NetName=NetR8_2|NetColor=$00E8864A
+Net111=NetName=P5V_MEAS|NetColor=$00E8864A
+Net112=NetName=PWM|NetColor=$004FA86A
+Net113=NetName=PWM_DRV1|NetColor=$004FA86A
+Net114=NetName=PWM_DRV2|NetColor=$004FA86A
+Net115=NetName=PWM_DRV3|NetColor=$004FA86A
+Net116=NetName=PWM_DRV4|NetColor=$004FA86A
+Net117=NetName=RESET|NetColor=clLime
+Net118=NetName=RST|NetColor=clLime
+Net119=NetName=RUN|NetColor=clLime
+Net120=NetName=SLEEP|NetColor=$004FA86A
+Net121=NetName=SLEEP_DRV1|NetColor=$004FA86A
+Net122=NetName=SLEEP_DRV2|NetColor=$004FA86A
+Net123=NetName=SLEEP_DRV3|NetColor=$004FA86A
+Net124=NetName=SLEEP_DRV4|NetColor=$004FA86A
+Net125=NetName=SMB.ALERT|NetColor=$0032C2F1
+Net126=NetName=SMB.ALERT_BRD_TMP_A|NetColor=$0032C2F1
+Net127=NetName=SMB.ALERT_BRD_TMP_B|NetColor=$0032C2F1
+Net128=NetName=SMB0.ALERT|NetColor=$0032C2F1
+Net129=NetName=VMOT|NetColor=clRed
+Net130=NetName=VREG_AVDD|NetColor=$000099FF
+Net131=NetName=VREG_LX|NetColor=$000099FF
 
 [Comparison Options]
 ComparisonOptions0=Kind=Net|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0

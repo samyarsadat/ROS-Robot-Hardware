@@ -2,14 +2,10 @@
 FileName = Pack_BMS_Module.GBR
 AutoAperture = True
 *************************************************************
-Generating : Bottom Paste
-      File : Pack_BMS_Module.GBP
+Generating : Bottom Overlay
+      File : Pack_BMS_Module.GBO
 
-    Adding Layer      : Bottom Paste
-
-    Adding Layer      : Bottom Layer
-
-    Adding Layer      : Multi-Layer
+    Adding Layer      : Bottom Overlay
 
 
 Used DCodes :
@@ -56,10 +52,10 @@ Used DCodes :
 *************************************************************
 
 *************************************************************
-Generating : Bottom Solder
-      File : Pack_BMS_Module.GBS
+Generating : Bottom Paste
+      File : Pack_BMS_Module.GBP
 
-    Adding Layer      : Bottom Solder
+    Adding Layer      : Bottom Paste
 
     Adding Layer      : Bottom Layer
 
@@ -67,16 +63,23 @@ Generating : Bottom Solder
 
 
 Used DCodes :
-    D73
-    D74
-    D75
-    D76
-    D77
-    D78
-    D79
-    D80
-    D81
-    D82
+*************************************************************
+
+*************************************************************
+Generating : Top Overlay
+      File : Pack_BMS_Module.GTO
+
+    Adding Layer      : Top Overlay
+
+
+Used DCodes :
+    D10
+    D11
+    D12
+    D13
+    D14
+    D15
+    D16
 *************************************************************
 
 *************************************************************
@@ -131,33 +134,6 @@ Used DCodes :
     D80
     D81
     D82
-*************************************************************
-
-*************************************************************
-Generating : Bottom Overlay
-      File : Pack_BMS_Module.GBO
-
-    Adding Layer      : Bottom Overlay
-
-
-Used DCodes :
-*************************************************************
-
-*************************************************************
-Generating : Top Overlay
-      File : Pack_BMS_Module.GTO
-
-    Adding Layer      : Top Overlay
-
-
-Used DCodes :
-    D10
-    D11
-    D12
-    D13
-    D14
-    D15
-    D16
 *************************************************************
 
 *************************************************************
@@ -228,6 +204,30 @@ Used DCodes :
     D88
     D89
     D90
+*************************************************************
+
+*************************************************************
+Generating : Bottom Solder
+      File : Pack_BMS_Module.GBS
+
+    Adding Layer      : Bottom Solder
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D73
+    D74
+    D75
+    D76
+    D77
+    D78
+    D79
+    D80
+    D81
+    D82
 *************************************************************
 
 *************************************************************
